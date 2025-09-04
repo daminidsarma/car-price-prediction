@@ -1,50 +1,72 @@
-# Car Price Predictor
+🚗 Car Price Prediction using Linear Regression (Quikr Dataset)
+📌 Overview
 
-Project link: https://car-price-price.herokuapp.com
-Demo Video: https://youtu.be/HEaFU68WAPM
+This project applies Linear Regression to predict used car resale prices using the Quikr dataset.
+It includes:
 
-<img src="https://github.com/rajtilakls2510/car_price_predictor/blob/master/demo.png">
+A machine learning pipeline with preprocessing, feature engineering, and regression modeling.
 
+An interactive Streamlit app for real-time price prediction.
 
+A dataset of 816 car listings across 7 attributes (company, model, year, fuel type, kms driven, etc.).
 
-# Aim
+The trained model achieved a maximum R² score of 0.899, ensuring high predictive reliability.
 
-This project aims to predict the Price of an used Car by taking it's Company name, it's Model name, Year of Purchase, and other parameters.
+✨ Features
 
-<img src="https://github.com/rajtilakls2510/car_price_predictor/blob/master/predict.png">
+🔍 Predict resale price of cars based on details like company, model, year, fuel type, kms driven.
 
-## How to use?
+📊 Robust preprocessing: handling missing values, feature scaling, and encoding.
 
-1. Clone the repository
-2. Install the required packages in "requirements.txt" file.
+🖥️ User-friendly Streamlit app with dropdowns and input fields.
 
-Some packages are:
- - numpy 
- - pandas 
- - scikit-learn
+📂 Dataset preview option and expandable results.
 
-3. Run the "application.py" file
-And you are good to go. 
+📂 Project Structure
+├── app.py                     # Streamlit application
+├── LinearRegressionModel.pkl  # Trained regression model
+├── Cleaned_Car_data.csv       # Dataset (816 rows, 7 features)
+├── requirements.txt           # Python dependencies
+└── README.md                  # Project documentation
 
-# Description
+⚙️ Installation & Setup
+1️⃣ Clone the repository
+git clone https://github.com/<your-username>/car-price-predictor.git
+cd car-price-predictor
 
-## What this project does?
+2️⃣ Create a virtual environment (recommended)
+python -m venv venv
+source venv/bin/activate      # Linux/Mac
+venv\Scripts\activate         # Windows
 
-1. This project takes the parameters of an used car like: Company name, Model name, Year of Purchase, Fuel Type and Number of Kilometers it has been driven.
-2. It then predicts the possible price of the car. For example, the image below shows the predicted price of our Hyundai Grand i10. 
+3️⃣ Install dependencies
+pip install -r requirements.txt
 
-<img src="https://github.com/rajtilakls2510/car_price_predictor/blob/master/predict.png">
+4️⃣ Run the Streamlit app
+streamlit run app.py
 
-## How this project does?
+🎮 Usage
 
-1. First of all the data was scraped from Quikr.com (https://quikr.com) 
-Link for data: https://github.com/rajtilakls2510/car_price_predictor/blob/master/quikr_car.csv
+Select Car Company from the dropdown.
 
-2. The data was cleaned (it was super unclean :( ) and analysed.
+Choose the Model, Year, Fuel Type.
 
-3. Then a Linear Regression model was built on top of it which had 0.92 R2_score.
+Enter the Kilometres Driven.
 
-Link for notebook: https://github.com/rajtilakls2510/car_price_predictor/blob/master/Quikr%20Analysis.ipynb
+Click Predict Price → Get instant resale value (₹).
 
-4. This project was given the form of an website built on Flask where we used the Linear Regression model to perform predictions.
+📊 Model Performance
 
+Algorithm: Linear Regression
+
+Dataset size: 816 car listings
+
+Maximum R² Score: 0.899
+
+🚀 Future Improvements
+
+Add support for advanced regression models (Ridge, Lasso, Random Forest).
+
+Include visualizations (price trends per company, year).
+
+Enable batch predictions via CSV upload.
